@@ -118,7 +118,7 @@ a:hover {
   padding-top: 0px;
   padding-bottom: 24px;
   margin: 0 auto;
-  width: 95%;
+  width: 100%;
   display: flex;
   flex-wrap: wrap;
   justify-content: center; /* keeps content centered overall */
