@@ -1,0 +1,270 @@
+/****** Main site styles ***************/
+
+:root {
+  --body-font: brown;
+  --page-width: min(100vw, 700px);
+  --page-offset-left: max(0px, calc(0.5 * (100vw - var(--page-width))));
+  --header-height: 200px;
+}
+
+::selection {
+  background: #f2e5eb;
+}
+
+body {
+  width: 100%;
+  height: 100%;
+  font-size: min(20px, 2.4vw);
+  font-family: "Fira Sans", serif;
+  font-weight: 300;
+}
+
+a:link, a:visited {
+  text-decoration: none;
+  color: #b16286;
+}
+
+a:hover {
+  color: #196094;
+}
+
+/****** Header ***************/
+
+
+#head {
+  top: 0;
+  left: var(--page-offset-left);
+  width: var(--page-width);
+  height: var(--header-height);
+  line-height: var(--header-height);
+  border-bottom: 7px solid black;
+  padding-top: 16px;
+  padding-bottom: 16px;
+  margin: 0 auto;
+}
+
+#logo {
+}
+
+#logo img {
+  height: var(--header-height);
+  margin: auto;
+  display: block;
+}
+
+
+/****** Contents ***************/
+
+#container {
+  top: calc(var(--header-height) + 54px);
+  left: var(--page-offset-left);
+  width: calc(var(--page-width) - 32px);
+  padding-left: 16px;
+  padding-right: 16px;
+  padding-bottom: 16px;
+  border-bottom: 7px solid black;
+  font-size: min(18px, 5vw);
+  line-height: min(22px, 6.1vw);
+  text-align: justify;
+  hyphens: auto;
+  margin: 0 auto;
+}
+
+.section {
+  padding-top: 1.5em;
+}
+
+.section span {
+  color: #8f3f71;
+  font-size: 1.2em;
+  display:inline-block;
+  font-weight: 400;
+  width: 100%;
+  border-bottom: 1px dotted #8f3f71;
+}
+
+.section p {
+  padding-bottom: 16px;
+}
+
+.section ul {
+  padding-top: 0em;
+  list-style-type: none;
+}
+
+.section ul li {
+  padding-top: 1em;
+}
+
+.photo-row {
+  padding-top: 0.2em;
+  padding: 0.2em;
+  display: flex;
+  justify-content: space-around;
+}
+
+.photo-row img {
+  height: min(100px, calc(0.15 * (var(--page-width))));
+}
+
+.funding {
+  padding-top: 1em;
+  padding-bottom: 1em;
+}
+
+/****** Image Links ***************/
+
+.image-container {
+  padding-top: 0px;
+  padding-bottom: 24px;
+  margin: 0 auto;
+  width: 95%;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center; /* keeps content centered overall */
+  gap: 16px; /* optional spacing between items */
+}
+
+.item {
+  width: calc(30% - 12px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: 1px solid #ccc;         /* soft grey border */
+  border-radius: 8px;             /* subtle rounding */
+  padding: 8px;
+  background-color: #fff;      /* light background */
+  cursor: pointer;               /* pointer on hover */
+  transition: all 0.1s ease-in-out;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05); /* soft shadow */
+}
+
+.item:hover {
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* slightly more lift */
+}
+
+.item:active {
+  transform: translateY(3px);     /* simulates a button press */
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.1); /* pressed-in shadow */
+}
+
+.item img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  pointer-events: none; /* so the image doesn't interfere with clicking the container */
+}
+
+/****** Footer ***************/
+
+#footer {
+  left: var(--page-offset-left);
+  width: var(--page-width);
+  height: 60px;
+  margin: 0 auto;
+}
+
+#footer span {
+  font-size: 0.8em;
+  padding-top: 16px;
+  margin: 0 auto;
+  text-align: center;
+  display: block;
+}
+
+#footer span a {
+  color: #000;
+}
+
+/****** Book Page ***************/
+
+.book {
+  display: flex;
+}
+
+.book h1 {
+  font-size: 1.3em;
+  line-height: 1.2em;
+}
+
+.book h2 {
+  font-weight: normal;
+  line-height: 1.2em;
+  font-size: 0.9em;
+}
+
+.book p {
+  padding-top: 1em;
+  font-weight: normal;
+  line-height: 1.5em;
+  font-size: 0.9em;
+}
+
+.book a {
+  color: #000;
+}
+
+.bookimg {
+  height: min(300px, 40vw);
+  display: inline-block;
+}
+
+.bookdiv {
+  display: inline-block;
+  width: 100%;
+  padding-left: 16px;
+}
+
+.multi {
+  padding-top: 1em;
+}
+
+.multi p {
+  padding-top: 1em;
+}
+
+.book .button-grp {
+  display: flex;
+  justify-content: space-around;
+  margin-top: 1em;
+}
+
+.book .button {
+  background-color: #4CAF50; /* Green */
+  border: none;
+  color: white;
+  padding: 0.5em 0.5em;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 1em;
+  border-radius: 1em;
+}
+
+/****** Responsive Design ***************/
+
+@media only screen and (max-width: 600px) {
+
+#container {
+  text-align: left;
+}
+.book p {
+  display: none;
+}
+}
+
+
+@media only screen and (max-width: 700px) {
+
+.book .button {
+  background-color: #4CAF50; /* Green */
+  border: none;
+  color: white;
+  padding: 0.3em 0.4em;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 0.6em;
+  border-radius: 1em;
+}
+}
