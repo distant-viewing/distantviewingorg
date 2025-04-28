@@ -13,4 +13,18 @@ for (i in seq_along(d)) {
 }
 
 
+library(magick)
+library(stringi)
+
+d <- dir("full")
+e <- stri_replace_all(d, ".avif", fixed = ".png")
+
+for (j in seq_along(d)) {
+  img <- image_read(file.path("full", d[j]))
+  img_resized <- image_scale(img, "x200")
+  image_write(
+    img_resized, path = file.path("logos", e[j]), format = "avif"
+  )  
+}
+
 
