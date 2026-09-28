@@ -5,12 +5,12 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Distant Viewing Lab</title>
     <link rel="shortcut icon" type="image/x-icon" href="https://distantviewing.org/favicon.ico"/>
-    <link rel="stylesheet" href="css/reset.css" async>
-    <link rel="stylesheet" href="css/site.css" async>
+    <link rel="stylesheet" href="css/reset.css?v=3ca82429" async>
+    <link rel="stylesheet" href="css/site.css?v=3ca82429" async>
     <script defer data-domain="distantviewing.org" src="https://plausible.io/js/script.hash.js"></script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Fira+Sans:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet" async>
+    <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,400;0,600;1,400&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
   </head>
   <body>
   <div id="head">
@@ -20,94 +20,85 @@
   </div>
   <div id="container">
 
-    <!-- ABOUT SECTION -->    
-    <div class="section">
-      <p> The Distant Viewing Lab uses and develops computational techniques to
-        analyze visual culture on a large scale. We develop tools, methods, and
-        datasets that can be re-used by other researchers. The lab engages closely
-        with critical cultural and data studies, aiming to make explicit the
-        interpretive act of algorithmic logic. The Lab is directed by
-        <a href="https://taylorarnold.org" target="_blank" rel="noopener noreferrer">Taylor Arnold</a> and
-        <a href="https://www.laurentilton.com/" target="_blank" rel="noopener noreferrer">Lauren Tilton</a>.
-        For the theoretical basis of the lab, please see our book <a href="https://www.distantviewing.org/book/" target="_blank" rel="noopener noreferrer"><i>Distant Viewing</i></a>
-        (MIT Press, 2023).
-      </p>
-
-      <p>
-        Here are direct links that highlight some of our most recent and ongoing work:
-      </p>
-
-      <div class="image-container">
-        <div class="item">
-          <a href="https://distantviewing.org/dvexplorer" target="_blank" rel="noopener noreferrer">
-            <img src="logo/logos/dvexplorer_logo.avif" alt="Distant Viewing Explorer"/>
-          </a>
-        </div>
-        <div class="item">
-          <a href="https://distantviewing.org/dvscripts" target="_blank" rel="noopener noreferrer">
-            <img src="logo/logos/dvscripts_logo.avif" alt="Distant Viewing Scripts"/>
-          </a>
-        </div>
-        <div class="item">
-          <a href="https://distantviewing.org/dvdata" target="_blank" rel="noopener noreferrer">
-            <img src="logo/logos/dvdata_logo.avif" alt="DV Data"/>
-          </a>
-        </div>
-        <div class="item">
-          <a href="https://distantviewing.org/book" target="_blank" rel="noopener noreferrer">
-            <img src="logo/logos/book_logo.avif" alt="Distant Viewing (MIT Press)"/>
-          </a>
-        </div>
-        <div class="item">
-          <a href="https://humanitiesdata.org" target="_blank" rel="noopener noreferrer">
-            <img src="logo/logos/hdata_logo.avif" alt="Humanities Data in R"/>
-          </a>
-        </div>
-        <div class="item">
-          <a href="https://digitaldocumerica.org" target="_blank" rel="noopener noreferrer">
-            <img src="logo/logos/digdocumerica_logo.avif" alt="Digital Documerica"/>
-          </a>
-        </div>
-        <div class="item">
-          <a href="https://photogrammar.org" target="_blank" rel="noopener noreferrer">
-            <img src="logo/logos/photogrammar_logo.avif" alt="Photogrammar"/>
-          </a>
-        </div>
-      </div>
+    <!-- HERO SECTION -->
+    <div class="hero">
+      <img src="img/hero/mosaic.webp" alt="A grid of 224 film cover designs, chosen at random from the collection the lab studies" width="1452" height="508"/>
+      <p class="hero-note">Covers from a selection of 224 out of 23,432 videos from our collection.</p>
     </div>
 
-    <!-- MEMBERS SECTION -->
+    <!-- ABOUT SECTION -->
     <div class="section">
-      <span>MEMBERS</span>
+      <p class="lead">
+        The Distant Viewing Lab studies how messages are formed, transmitted, and
+        received through visual and multimodal media. Film, television, photography,
+        and the platforms that carry them shape what people see, remember, and
+        believe; we develop computational methods to measure that process at scale.
+        Our current focus is film and television, where we quantify how moving
+        images are constructed and connect those choices to the industries that
+        produce them and the audiences that interpret them. The work draws on statistics, media
+        studies, cognitive science, and the computational social sciences, and we
+        take seriously the questions of measurement, evidence, and replication that
+        arise when culture becomes data. Because visual media are also cultural
+        objects, we engage closely with critical cultural and data studies, aiming
+        to make explicit the interpretive act of algorithmic logic. We build open
+        tools and datasets so that researchers across these fields can reuse and
+        extend our work. The Lab is directed by
+        <a href="https://taylorarnold.org" target="_blank" rel="noopener noreferrer">Taylor Arnold</a> and
+        <a href="https://www.laurentilton.com/" target="_blank" rel="noopener noreferrer">Lauren Tilton</a>.
+        For the theoretical basis of the lab, see <a href="https://www.distantviewing.org/book/" target="_blank" rel="noopener noreferrer"><i>Distant Viewing</i></a>
+        (MIT Press, 2023).
+      </p>
+    </div>
+
+    <!-- RESEARCH AREAS SECTION -->
+    <div class="section">
+      <h2>Research areas</h2>
       <ul>
-        <li>
-          <b>Taylor Arnold</b>: Co-Director. Professor of Data Science and Statistics at the University of Richmond. [<a href="https://taylorarnold.org" target="_blank" rel="noopener noreferrer">website</a>]
+        <li class="area">
+          <img class="area-thumb" src="img/figures/area-film-tv.webp" alt="Median shot length across one hundred U.S. sitcom series by year of first broadcast, falling from about five seconds in the 1950s to under three seconds after 2000." width="320" height="320"/>
+          <div>
+          <b>Film and Television Form</b>: How do film and television communicate? We measure how moving images are constructed and how those choices vary across genres, industries, and national contexts, building on and testing claims from film studies, film cognition, and media effects research. Recent work: "Every Shot, Zero-Shot" (2026), "The Shortcom Is Not a Short Sitcom" (2026), "Sitcom Form and Function" (2025), "Visual Style in Two Network Era Sitcoms" (2019).
+          </div>
         </li>
-        <li>
-          <b>Lauren Tilton</b>: Co-Director. Professor of Digital Humanities and E. Claiborne Robins Professor of Liberal Arts at the University of Richmond. [<a href="https://www.laurentilton.com/" target="_blank" rel="noopener noreferrer">website</a>]
+        <li class="area">
+          <img class="area-thumb" src="img/figures/area-statistics.webp" alt="Confusion matrix from a replication study, comparing predicted and true national origin across six categories of television series." width="320" height="320"/>
+          <div>
+          <b>Statistical Evidence and Methods</b>: What counts as evidence when the corpus is the population, and how do we draw conclusions about producers and audiences from the media they make and watch? We study inference, replication, and the reuse of annotations for cultural data, drawing on statistics and computational social science. Recent work: "Closed Corpora, Open Questions" (2026), "Creating Reusable Annotations for the Computational Analysis of Visual Culture" (2026).
+          </div>
         </li>
-        <li>
-          <b>Jennifer Marine</b>: Postdoctoral Fellow in the lab from 2026 to 2028. She holds a Ph.D. in Art History from the University of Virginia, where her research explored intersecting histories of science, technology, media studies, and gender.
+        <li class="area">
+          <img class="area-thumb" src="img/figures/area-photography.webp" alt="Search results for the query a red car in Digital Documerica: a grid of sixteen 1970s Environmental Protection Agency photographs retrieved by multimodal embedding, each showing a red automobile." width="320" height="320"/>
+          <div>
+          <b>Photography and Documentary Archives</b>: Computational discovery and analysis of historical photographic collections, with attention to the materiality of archives and the design of models suited to them. Projects: Photogrammar, Digital Documerica, ADDI. Recent work: "Explainable Search and Discovery" (2024), "Automated Image Color Mapping" (2024), "Matérialité et vision par ordinateur" (2026).
+          </div>
+        </li>
+        <li class="area">
+          <img class="area-thumb" src="img/figures/area-tools-data.webp" alt="DV Data page for the film À bout de souffle (1960), showing its poster and summary, a band of 58 detected scenes, and a timeline of when each named character appears on screen, derived from face tracking." width="320" height="320"/>
+          <div>
+          <b>Tools and Data</b>: Open-source software and reusable datasets for multimodal analysis: Distant Viewing Explorer, Distant Viewing Scripts, the Distant Viewing Toolkit, and DV Data. We aim for outputs that support both humanistic interpretation and empirical testing.
+          </div>
         </li>
       </ul>
     </div>
 
-    <!-- ALUMNI SECTION -->
+    <!-- NEWS SECTION -->
     <div class="section">
-      <span>LAB ALUMNI</span>
-      <ul>
+      <h2>News</h2>
+      <ul class="news">
         <li>
-          <b>Justin Wigard</b>: Mellon-funded postdoctoral researcher in the lab from 2022 to 2024. He is Assistant Professor of 20th and 21st Century US Literature at the University of North Dakota, where he works and teaches in comics studies, game studies, and digital humanities. [<a href="https://justinwigard.com/" target="_blank" rel="noopener noreferrer">website</a>]
+          <span class="date">February 2027</span>
+          <span class="entry">The lab will host a workshop at the University of Richmond in mid-February. Details to follow.</span>
         </li>
         <li>
-          <b>Mia Lazar</b>: Research Fellow at the Distant Viewing Lab from January 2023 to May 2025. Mia produced documentary vignettes, conducted oral histories and archival research, and managed social media accounts. She graduated from the University of Richmond in May 2024.
+          <span class="date">September 2026</span>
+          <span class="entry">The lab held its HAVI Symposium at Bowdoin College on 18&ndash;19 September.</span>
         </li>
       </ul>
     </div>
 
     <!-- PUBLICATIONS SECTION -->
     <div class="section">
-      <span>PUBLICATIONS</span>
+      <h2>Publications</h2>
       <ul>
         <li>T. Arnold. (Preprint, 2026) "Closed Corpora, Open Questions: Rethinking Statistical Evidence in Computational Humanities." doi:10.5281/zenodo.21935531. <a href="https://zenodo.org/records/21935531/files/arnold2026replication.pdf?download=1" target="_blank" rel="noopener noreferrer">[pdf]</a> <a href="https://doi.org/10.5281/zenodo.21935531" target="_blank" rel="noopener noreferrer">[link]</a></li>
         <li>T. Arnold. (Preprint, 2026) "The Shortcom Is Not a Short Sitcom: Visual and Aural Pacing in French Television Comedy." doi:10.5281/zenodo.21935481. <a href="https://zenodo.org/records/21935481/files/arnold2026shortcom.pdf?download=1" target="_blank" rel="noopener noreferrer">[pdf]</a> <a href="https://doi.org/10.5281/zenodo.21935481" target="_blank" rel="noopener noreferrer">[link]</a></li>
@@ -132,29 +123,98 @@
       </ul>
     </div>
 
-    <!-- PROJECTS SECTION -->
+    <!-- MEMBERS SECTION -->
     <div class="section">
-      <span>DIGITAL PROJECTS</span>
-      <ul>
-        <li><b>Photogrammar</b>: A web-based visualization platform for exploring the 170,000 photographs taken by the FSA and OWI agencies of the U.S. Federal Government between 1935 and 1943. <a href="https://photogrammar.org/maps" target="_blank" rel="noopener noreferrer">[link]</a></li>
-        <li><b>ADDI</b> (Access &amp; Discovery of Documentary Images) was designed to adapt and apply computer vision algorithms to aid in the discovery and use of digital collections, specifically documentary photography collections held by the Library of Congress. <a href="https://github.com/distant-viewing/addi" target="_blank" rel="noopener noreferrer">[link]</a></li>
-        <li><b>Digital Documerica</b>: Exploring Environmental Photography from the 1970s seeks to broaden knowledge and engagement with the Documerica project through a set of tools and resources to explore the photographic archive of the collection. <a href="https://digitaldocumerica.org/" target="_blank" rel="noopener noreferrer">[link]</a></li>
-      </ul>
+      <h2>Members</h2>
+      <div class="people">
+        <div class="person">
+          <img src="img/members/arnold-taylor.jpg" alt="Taylor Arnold" width="84" height="84"/>
+          <div>
+            <div class="name">Taylor Arnold</div>
+            <div class="role">Co-Director</div>
+            <div class="bio">Professor of Data Science and Statistics at the University of Richmond. <a href="https://taylorarnold.org" target="_blank" rel="noopener noreferrer">Website</a></div>
+          </div>
+        </div>
+        <div class="person">
+          <img src="img/members/tilton-lauren.jpg" alt="Lauren Tilton" width="84" height="84"/>
+          <div>
+            <div class="name">Lauren Tilton</div>
+            <div class="role">Co-Director</div>
+            <div class="bio">Professor of Digital Humanities and E. Claiborne Robins Professor of Liberal Arts at the University of Richmond. <a href="https://www.laurentilton.com/" target="_blank" rel="noopener noreferrer">Website</a></div>
+          </div>
+        </div>
+        <div class="person">
+          <img src="img/members/marine-jennifer.jpg" alt="Jennifer Marine" width="84" height="84"/>
+          <div>
+            <div class="name">Jennifer Marine</div>
+            <div class="role">Postdoctoral Fellow, 2026&ndash;2028</div>
+            <div class="bio">Ph.D. in Art History from the University of Virginia, with research on intersecting histories of science, technology, media studies, and gender.</div>
+          </div>
+        </div>
+      </div>
     </div>
 
-    <!-- SOFTWARE SECTION -->
+    <!-- ALUMNI SECTION -->
     <div class="section">
-      <span>SOFTWARE</span>
+      <h2>Lab alumni</h2>
+      <div class="people">
+        <div class="person">
+          <div>
+            <div class="name">Justin Wigard</div>
+            <div class="role">Mellon Postdoctoral Researcher, 2022&ndash;2024</div>
+            <div class="bio">Now Assistant Professor of 20th and 21st Century US Literature at the University of North Dakota, working in comics studies, game studies, and digital humanities. <a href="https://justinwigard.com/" target="_blank" rel="noopener noreferrer">Website</a></div>
+          </div>
+        </div>
+        <div class="person">
+          <div>
+            <div class="name">Mia Lazar</div>
+            <div class="role">Research Fellow, 2023&ndash;2025</div>
+            <div class="bio">Produced documentary vignettes, conducted oral histories and archival research, and managed the lab&rsquo;s social media. University of Richmond, class of 2024.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- TOOLS AND PROJECTS SECTION -->
+    <div class="section">
+      <h2>Tools + Public Projects</h2>
       <ul>
-        <li><b>Distant Viewing Explorer</b>: a free, open-source, web-based software designed to help anyone apply state-of-the-art AI algorithms to study visual and multimodal collections. <a href="https://distantviewing.org/dvexplorer/" target="_blank" rel="noopener noreferrer">[link]</a></li>
-        <li><b>Distant Viewing Scripts</b>: free, open-source website that provides tutorials and scripts for doing computational analysis with visual and multimodal data. <a href="https://distantviewing.org/dvscripts/" target="_blank" rel="noopener noreferrer">[link]</a></li>
-        <li><b>Distant Viewing Toolkit</b>: a Python package that facilitates the computational analysis of still and moving images. <a href="https://github.com/distant-viewing/dvt" target="_blank" rel="noopener noreferrer">[link]</a></li>
+        <li class="tool">
+          <a href="https://distantviewing.org/dvexplorer" target="_blank" rel="noopener noreferrer"><img class="tool-logo" src="logo/logos/dvexplorer_logo.avif" alt="Distant Viewing Explorer" width="413" height="200"/></a>
+          <div>
+            <b><a href="https://distantviewing.org/dvexplorer" target="_blank" rel="noopener noreferrer">Distant Viewing Explorer</a></b>: Open-source web software for applying AI models to visual and multimodal collections.
+          </div>
+        </li>
+        <li class="tool">
+          <a href="https://distantviewing.org/dvscripts" target="_blank" rel="noopener noreferrer"><img class="tool-logo" src="logo/logos/dvscripts_logo.avif" alt="Distant Viewing Scripts" width="413" height="200"/></a>
+          <div>
+            <b><a href="https://distantviewing.org/dvscripts" target="_blank" rel="noopener noreferrer">Distant Viewing Scripts</a></b>: Tutorials and scripts for the computational analysis of visual and multimodal data.
+          </div>
+        </li>
+        <li class="tool">
+          <a href="https://distantviewing.org/dvdata" target="_blank" rel="noopener noreferrer"><img class="tool-logo" src="logo/logos/dvdata_logo.avif" alt="DV Data" width="413" height="200"/></a>
+          <div>
+            <b><a href="https://distantviewing.org/dvdata" target="_blank" rel="noopener noreferrer">DV Data</a></b>: Reusable datasets and annotations produced by the lab&rsquo;s research.
+          </div>
+        </li>
+        <li class="tool">
+          <a href="https://digitaldocumerica.org" target="_blank" rel="noopener noreferrer"><img class="tool-logo" src="logo/logos/digdocumerica_logo.avif" alt="Digital Documerica" width="413" height="200"/></a>
+          <div>
+            <b><a href="https://digitaldocumerica.org" target="_blank" rel="noopener noreferrer">Digital Documerica</a></b>: Tools and resources for exploring the 1970s Documerica environmental photography project.
+          </div>
+        </li>
+        <li class="tool">
+          <a href="https://photogrammar.org" target="_blank" rel="noopener noreferrer"><img class="tool-logo" src="logo/logos/photogrammar_logo.avif" alt="Photogrammar" width="413" height="200"/></a>
+          <div>
+            <b><a href="https://photogrammar.org" target="_blank" rel="noopener noreferrer">Photogrammar</a></b>: A platform for exploring the 170,000 FSA and OWI photographs taken between 1935 and 1943.
+          </div>
+        </li>
       </ul>
     </div>
 
     <!-- WORKSHOPS SECTION -->
     <div class="section">
-      <span>WORKSHOPS</span>
+      <h2>Workshops</h2>
       <ul>
         <li>
         The lab offers in-person and virtual workshops at various levels, ranging from
@@ -171,7 +231,7 @@
 
     <!-- FUNDING SECTION -->
     <div class="section">
-      <span>FUNDING</span>
+      <h2>Funding</h2>
       <ul>
         <li>
           The lab and its projects have received generous funding from the National Endowment for
@@ -180,10 +240,12 @@
         </li>
       </ul>
       <div class="photo-row">
-        <a href="https://www.mellon.org/" target="_blank" rel="noopener noreferrer"><img src="logo/logos/mellon_logo.avif" alt="Mellon Foundation"/></a>
         <a href="https://www.neh.gov/" target="_blank" rel="noopener noreferrer"><img src="logo/logos/neh_logo.avif" alt="National Endowment for the Humanities"/></a>
+        <a href="https://www.mellon.org/" target="_blank" rel="noopener noreferrer"><img src="logo/logos/mellon_logo.avif" alt="Mellon Foundation"/></a>
+        <a href="https://www.schmidtsciences.org/" target="_blank" rel="noopener noreferrer"><img src="logo/logos/schmidt_logo.svg" alt="Schmidt Sciences"/></a>
       </div>
     </div>
+
 
   </div>
 
