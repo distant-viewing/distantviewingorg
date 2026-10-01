@@ -31,6 +31,11 @@ a:link, a:visited {
   color: #b16286;
 }
 
+a[href^="mailto:"] {
+  hyphens: none;
+  white-space: nowrap;
+}
+
 a:hover {
   color: #196094;
 }
@@ -362,6 +367,104 @@ a:hover {
   border-radius: 1em;
 }
 
+/****** Subpage header ***************/
+
+.head-sub {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.backlink {
+  font-size: 0.95em;
+  line-height: 1.4;
+  white-space: nowrap;
+}
+
+/****** Workshops page ***************/
+
+.page-title {
+  font-family: var(--heading-font);
+  font-weight: 600;
+  font-size: 2em;
+  line-height: 1.2;
+  color: var(--accent);
+  text-align: left;
+}
+
+.section .page-subtitle {
+  color: var(--muted);
+  padding: 0.3em 0 1em 0;
+}
+
+.section ul.bullets {
+  list-style-type: disc;
+  padding-left: 1.4em;
+  padding-bottom: 1em;
+}
+
+.section ul.bullets li {
+  padding-top: 0.35em;
+}
+
+.workshop-dates .date {
+  flex-basis: 11em;
+}
+
+.apply {
+  padding-top: 2.5em;
+  text-align: center;
+}
+
+a.apply-button:link,
+a.apply-button:visited {
+  display: inline-block;
+  background: var(--accent);
+  color: #fff;
+  font-family: var(--heading-font);
+  font-weight: 600;
+  font-size: 1.2em;
+  letter-spacing: 0.02em;
+  padding: 0.5em 1.6em;
+  border-radius: 999px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.18);
+  transition: background 0.15s, transform 0.15s;
+}
+
+a.apply-button:hover,
+a.apply-button:focus-visible {
+  background: #6f2f57;
+  color: #fff;
+  transform: translateY(-1px);
+}
+
+.apply .apply-note {
+  color: var(--muted);
+  font-size: 0.92em;
+  padding-top: 0.6em;
+}
+
+.sponsor {
+  margin-top: 2.5em;
+  border-top: 1px solid var(--rule);
+  text-align: center;
+}
+
+.sponsor img {
+  height: 70px;
+  width: auto;
+  display: block;
+  margin: 0 auto 1em auto;
+}
+
+.sponsor p {
+  color: var(--muted);
+  font-size: 0.95em;
+  max-width: 34em;
+  margin: 0 auto;
+  text-align: center;
+}
+
 /****** Responsive Design ***************/
 
 @media only screen and (max-width: 600px) {
@@ -397,6 +500,14 @@ body {
 }
 .book p {
   display: none;
+}
+.page-title {
+  font-size: 1.6em;
+}
+a.apply-button:link,
+a.apply-button:visited {
+  font-size: 1.1em;
+  padding: 0.5em 1.4em;
 }
 }
 
