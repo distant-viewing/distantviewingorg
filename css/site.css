@@ -84,6 +84,25 @@ a:hover {
   text-align: right;
 }
 
+/****** Callout ***************/
+
+.callout {
+  margin-top: 0.5em;
+  padding: 1em 1.2em 1.1em 1.2em;
+  background: #f8f1f5;
+  border-left: 3px solid var(--accent);
+  border-radius: 0 4px 4px 0;
+}
+
+.callout h2 {
+  font-size: 0.8em;
+  font-weight: 600;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  color: var(--muted);
+  padding-bottom: 0.4em;
+}
+
 /****** Research area thumbnails ***************/
 
 .area {
@@ -489,6 +508,9 @@ body {
 .tool .tool-logo {
   width: 96px;
   flex-basis: 96px;
+}
+.callout {
+  padding: 0.9em 1em 1em 1em;
 }
 
 .news li {
